@@ -44,7 +44,8 @@
     "1d766d19f374b8faa821be68aa4c2014434a905d11e58a1d4f43a35f4b089895": "2026-11-28",
     "66a295df3b5435f9f29fe7c4a5f0d91512adcf32011ac315205b5a5cddfe77cb": "2026-12-01",
     "969d0881d5380963a9fd0c1d9d4659ef49583dd0abab80a23bc8c945292848b6": "2026-12-02",
-    "66db4eeff6d56141553f80eeaa3bfd634dd6ccd87bf3b7bdd45654f84d580304": "2026-12-03"
+    "66db4eeff6d56141553f80eeaa3bfd634dd6ccd87bf3b7bdd45654f84d580304": "2026-12-03",
+    "0ed7a5d5dd3371e74d084788baef29065d1008289f078489ee98b86095bb084a": "2026-12-04"
   },
   "daily": {
     "2026-01-10": {
@@ -741,9 +742,14 @@
       "anime": 12,
       "manga": 0,
       "total": 12
+    },
+    "2026-12-04": {
+      "anime": 13,
+      "manga": 0,
+      "total": 13
     }
   },
-  "last_change_at": "2026-12-03T21:01:11+07:00",
+  "last_change_at": "2026-12-04T21:01:07+07:00",
   "auto_sync_start_date": "2026-10-26",
   "baseline_source": "Anime List 2026.xlsx"
 }
